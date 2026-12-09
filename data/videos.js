@@ -98,5 +98,6 @@ const VIDEOS = [
   {"n": 80, "titulo": "Traditional Music of Benin (West African Music)", "id": "h6He0MWKJvk", "inicio": 0, "seg": 4236, "short": false, "macro": "África", "area": "África occidental", "region": "África", "pais": "Benín", "pueblo": "Diversos pueblos de Benín", "lat": 9.30769, "lon": 2.315834},
   {"n": 81, "titulo": "Cameroon Baka Pygmy Music", "id": "EMpVMBf-678", "inicio": 0, "seg": 3372, "short": false, "macro": "África", "area": "Bosque ecuatorial centroafricano", "region": "África", "pais": "Camerún", "pueblo": "Baka", "lat": 3.516667, "lon": 15.05},
   {"n": 82, "titulo": "Yoruba Drums From Benin (1996, Smithsonian Folkways) - Part 1/2", "id": "YZOg4xIiulw", "inicio": 0, "seg": 1709, "short": false, "macro": "África", "area": "África occidental", "region": "África", "pais": "Benín", "pueblo": "Yoruba", "lat": 6.98008, "lon": 2.6649},
-  {"n": 83, "titulo": "Musiques Du Gabon [Ocora] - 1968 - Full Album", "id": "C5bVlCKF50U", "inicio": 0, "seg": 2123, "short": false, "macro": "África", "area": "Bosque ecuatorial centroafricano", "region": "África", "pais": "Gabón", "pueblo": "Diversos pueblos de Gabón", "lat": -0.803689, "lon": 11.609444}
+  {"n": 83, "titulo": "Musiques Du Gabon [Ocora] - 1968 - Full Album", "id": "C5bVlCKF50U", "inicio": 0, "seg": 2123, "short": false, "macro": "África", "area": "Bosque ecuatorial centroafricano", "region": "África", "pais": "Gabón", "pueblo": "Diversos pueblos de Gabón", "lat": -0.803689, "lon": 11.609444},
+  
 ];
