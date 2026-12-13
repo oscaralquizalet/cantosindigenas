@@ -166,7 +166,8 @@ Cantos.mapa = (function () {
     capas = {
       calles: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: osm }),
       satelite: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { maxZoom: 18, attribution: 'Tiles © Esri — Maxar, Earthstar Geographics, GIS User Community' }),
-      claro: L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', { subdomains: 'abcd', maxZoom: 20, attribution: osm + ' © <a href="https://carto.com/attributions">CARTO</a>' })
+      claro: L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', { subdomains: 'abcd', maxZoom: 20, attribution: osm + ' © <a href="https://carto.com/attributions">CARTO</a>' }),
+      antiguo: L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', { subdomains: 'abcd', maxZoom: 20, className: 'tiles-antiguo', attribution: osm + ' © <a href="https://carto.com/attributions">CARTO</a>' })
     };
     capas[baseActual].addTo(map);
     L.control.scale({ imperial: false, position: 'bottomright' }).addTo(map);
@@ -181,6 +182,7 @@ Cantos.mapa = (function () {
       if (!b || b.dataset.b === baseActual) return;
       map.removeLayer(capas[baseActual]);
       baseActual = b.dataset.b;
+      map.getContainer().classList.toggle('map-antiguo', baseActual === 'antiguo');
       capas[baseActual].addTo(map);
       document.querySelectorAll('#baseSwitch button').forEach(x => x.classList.toggle('on', x === b));
     });

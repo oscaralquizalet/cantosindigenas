@@ -97,3 +97,7 @@
   .mtools{top:8px;right:8px}
   .tgroup button{padding:.4em .55em;font-size:.72rem}
 }
+/* Mapa base "Antiguo" (prueba de estilo pictórico) */
+.tiles-antiguo{filter:sepia(.9) saturate(1.3) hue-rotate(-12deg) contrast(.92) brightness(.97)}
+.map-antiguo{background:#e8d9b5}
+.map-antiguo::after{content:"";position:absolute;inset:0;z-index:401;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(90,55,20,.28) 100%)}
