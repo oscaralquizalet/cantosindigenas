@@ -10,8 +10,9 @@ Cantos.player = (function () {
   function embed(v, autoplay) {
     const q = new URLSearchParams({ rel: '0', modestbranding: '1', playsinline: '1' });
     if (autoplay) q.set('autoplay', '1');
+    if (v.lista) q.set('list', v.lista);   /* lista de reproducción */
     if (v.inicio) q.set('start', v.inicio);
-    return `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?${q}" title="${esc(v.titulo)}" ` +
+    return `<iframe src="https://www.youtube-nocookie.com/embed/${v.lista ? 'videoseries' : v.id}?${q}" title="${esc(v.titulo)}" ` +
       `allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen" ` +
       `allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
   }

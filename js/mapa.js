@@ -39,7 +39,7 @@ Cantos.mapa = (function () {
   function popupHtml(v) {
     return `<div class="pop">
       <div class="pv" data-n="${v.n}" role="button" tabindex="0" aria-label="Reproducir: ${esc(v.titulo)}">
-        <img src="${v.thumb}" alt=""><span class="pbtn">▶</span><span class="pdur">${fmt(v.seg)}</span>
+        <img src="${v.thumb}" alt=""><span class="pbtn">▶</span><span class="pdur">${v.lista ? 'Lista · ' : ''}${fmt(v.seg)}</span>
       </div>
       <div class="pb">
         <span class="chip"><i style="--c:${Cantos.colorDe(v)}"></i>${esc(v.pueblo)} · ${esc(v.pais)}</span>

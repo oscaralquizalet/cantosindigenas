@@ -8,9 +8,11 @@
 
   VIDEOS.forEach(v => {
     v.thumb = `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`;
-    v.url = v.short
-      ? `https://www.youtube.com/shorts/${v.id}`
-      : `https://www.youtube.com/watch?v=${v.id}` + (v.inicio ? `&t=${v.inicio}s` : '');
+    v.url = v.lista
+      ? `https://www.youtube.com/watch?v=${v.id}&list=${v.lista}`
+      : v.short
+        ? `https://www.youtube.com/shorts/${v.id}`
+        : `https://www.youtube.com/watch?v=${v.id}` + (v.inicio ? `&t=${v.inicio}s` : '');
     v.hay = norm([v.titulo, v.pais, v.pueblo, v.macro, v.area].join(' '));
   });
 
